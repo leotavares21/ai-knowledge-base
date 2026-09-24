@@ -1,0 +1,14 @@
+# Diretrizes do Projeto: AI Knowledge Base (RAG)
+
+## Arquitetura
+
+- **Backend:** Python + FastAPI rodando em `backend/`
+- **Vector DB:** Qdrant
+- **LLM/Embeddings:** LangChain/OpenAI SDK via OmniRouter (`http://localhost:20128/v1`)
+- **Frontend:** Next.js (App Router) + TypeScript + Tailwind CSS rodando em `frontend/`
+
+## Regras de Código
+
+- Sempre utilize TypeScript estrito no frontend.
+- No backend, utilize Pydantic para validação de dados e `sse-starlette` para respostas em streaming.
+- Sempre crie os arquivos de dependências (`requirements.txt` no Python e `package.json` no Next.js).
