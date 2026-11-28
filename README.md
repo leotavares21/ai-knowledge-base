@@ -36,7 +36,7 @@ Uma aplicação full-stack que implementa a arquitetura **RAG (Retrieval-Augment
 
 ## 🎬 Demonstração
 
-![MediaSense Demo](https://github.com/user-attachments/assets/fb81bdf5-e850-43af-b3b8-2cd20369afe2)
+![MediaSense Demo](https://github.com/user-attachments/assets/4e70ea5d-ef04-45f8-880a-8952620fe9fb)
 
 ## 🚀 Como Executar o Projeto Localmente
 
